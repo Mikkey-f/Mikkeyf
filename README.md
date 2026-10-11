@@ -1,93 +1,76 @@
-<p align="center">
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Hi+There!+%F0%9F%91%8B;I'm+Mikkeyf;Welcome+to+my+Profile!" alt="Typing SVG" />
-</h1>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mikkeyf&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Mikkeyf?label=Followers&style=social" alt="GitHub followers" />
-</p>
-
----
-
-## 🚀 技术栈
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/jonacruz89/SAWARATSUKI.ServiceLogos/main/Html/HTML.png" alt="HTML" width="200"/>
-<img src="https://raw.githubusercontent.com/jonacruz89/SAWARATSUKI.ServiceLogos/main/React/React.png" alt="React" width="280"/>
-<img src="https://raw.githubusercontent.com/jonacruz89/SAWARATSUKI.ServiceLogos/main/Vue/Vue.png" alt="Vue" width="280"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=700&color=2563EB&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Mikkey-f.;LLM+Inference+Systems+%E2%80%94+KV+Cache+%26+Scheduling.;Database+%26+Storage+Engine+Internals.;Open+Source+%40+Apache+%C2%B7+CNCF." alt="Hi, I'm Mikkey-f" />
 
-<br/><br/>
+**👋 I work on the layer most people never see — making long-context LLM inference *predictable*, and building the storage engines underneath it.**
 
-<img src="https://raw.githubusercontent.com/jonacruz89/SAWARATSUKI.ServiceLogos/main/Node.js/Node.js.png" alt="Node.js" width="280" />
-<img src="https://raw.githubusercontent.com/jonacruz89/SAWARATSUKI.ServiceLogos/main/Go/Golang.png" alt="Go" width="180"/>
-<img src="https://raw.githubusercontent.com/jonacruz89/SAWARATSUKI.ServiceLogos/main/Java/Java.png" alt="Rust" width="180"/>
-<img src="https://raw.githubusercontent.com/jonacruz89/SAWARATSUKI.ServiceLogos/main/Python/Python.png" alt="Python" width="180"/>
+<code>🎂 Born 2004.09.06</code> &nbsp; <code>📍 Chengdu, China</code> &nbsp; <code>🎓 Sichuan University</code>
 
 </div>
 
 ---
 
-## 💻 开发工具 & 语言
+<table>
+<tr>
+<td valign="top" width="50%">
 
-<div align="center">
-  <img alt="html5" src="https://media.giphy.com/media/XAxylRMCdpbEWUAvr8/giphy.gif" width="100" title="HTML5">
-  <img alt="css3" src="https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif" width="100" title="CSS3">
-  <img alt="javascript" src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="100" title="JavaScript">
-  <img alt="python" src="https://i.giphy.com/media/LMt9638dO8dftAjtco/200.webp" width="100" title="Python">
-  <img alt="VSCode" src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100" title="VSCode">
-  <img alt="github" src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="100" title="GitHub">
-  <img alt="node" src="https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif" width="85" title="Node.js">
+#### 💼 Research & Internship
 
-</div>
+🌱 **Experience**
 
----
+**[Zhejiang University](https://www.zju.edu.cn/)** &nbsp;·&nbsp; `LLM Inference Systems` &nbsp;·&nbsp; `2025.11 – 2026.08`
 
-## 🎯 关于我
+**[openGemini](https://github.com/openGemini)** · Huawei Cloud &nbsp;·&nbsp; `Client SDK & CLI` &nbsp;·&nbsp; `2025.10 – 2025.12`
 
-```javascript
-const Mikkeyf = {
-    pronouns: "He" | "Him",
-    code: ["java", "Python", "Go", "Rust"],
-    technologies: {
-        frontEnd: {
-            js: ["React", "Vue", "Next.js"],
-            css: ["Tailwind", "Less", "Sass"]
-        },
-        backEnd: {
-            js: ["Node.js", "Express", "Koa"],
-            others: ["Go", "Rust"]
-        },
-        databases: ["MongoDB", "MySQL", "Redis"],
-        tools: ["Git", "Docker", "Webpack", "Vite"]
-    },
-    currentFocus: "全栈开发",
-    funFact: "代码改变世界 💻"
-};
-```
+</td>
+<td valign="top" width="50%">
 
+#### 💻 Open Source Experience
 
----
+- 🦌 **[apache/fesod](https://github.com/apache/fesod)** — Contributor · 5 merged PRs in a 6.3k★ Apache project
+- ☁️ **[openGemini](https://github.com/openGemini)** — Contributor · Go Client SDK & CLI · CNCF / Huawei Cloud
 
-## 📫 联系方式
+</td>
+</tr>
+</table>
+
+## 🧠 What I'm Into
+
+| | |
+|---|---|
+| **Artificial Intelligence** | Machine Learning · Deep Learning · Large Language Models |
+| **Backend & Distributed Systems** | Microservices · High Concurrency · API Design |
+| **Data & Databases** | SQL / NoSQL · Caching · Storage Systems |
+| **Cloud Native & DevOps** | Docker · Kubernetes · CI/CD · Observability |
+
+## 🛠 Tech Stack
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)](https://github.com/Mikkey-f)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](1647228132@qq.com)
-[![Blog](https://img.shields.io/badge/-Blog-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://blog.csdn.net/2301_80027247?spm=1000.2115.3001.5343)
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 
+<br/>
 
-</div>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/vLLM-4B5563?style=flat-square" />
+<img src="https://img.shields.io/badge/PagedAttention-4B5563?style=flat-square" />
+<img src="https://img.shields.io/badge/Mamba%20%2F%20SSM-4B5563?style=flat-square" />
+<img src="https://img.shields.io/badge/Ascend%20CANN-E4002B?style=flat-square" />
 
----
+<br/>
 
-<div align="center">
-
-  ### 💡 "Stay Hungry, Stay Foolish"
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
 
 </div>
